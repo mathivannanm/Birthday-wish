@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="theme-color" content="#070309">
+<title>For You, My Love ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap');
+:root{--bg:#070309;--pink:#ff5b8d;--rose:#ff9db9;--gold:#ffd88d;--white:#fff8fb;--muted:#b8abb1}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--white);font-family:Manrope,sans-serif;overflow-x:hidden}body.lock{overflow:hidden}
+#particles{position:fixed;inset:0;pointer-events:none;z-index:1}
+nav{position:fixed;z-index:20;top:0;width:100%;padding:20px 6vw;display:flex;justify-content:space-between;backdrop-filter:blur(12px);background:linear-gradient(#070309dd,transparent)}
+.logo{font-size:10px;letter-spacing:4px}.links a{color:#fff;text-decoration:none;font-size:11px;margin-left:20px;opacity:.65}.links a:hover{opacity:1}
+section{min-height:100vh;padding:110px 7vw;display:flex;align-items:center;position:relative}.container{max-width:1200px;width:100%;margin:auto}.center{text-align:center;justify-content:center}
+h1,h2,h3,.script{font-family:"Cormorant Garamond",serif}h1{font-size:clamp(70px,14vw,175px);line-height:.75;letter-spacing:-5px}h2{font-size:clamp(55px,8vw,100px);line-height:.85;letter-spacing:-2px}.gradient{background:linear-gradient(90deg,#fff,#ff9db9,#ffd88d);-webkit-background-clip:text;color:transparent}
+.kicker{color:var(--pink);font-size:10px;letter-spacing:4px;text-transform:uppercase;margin-bottom:18px}.small{font-size:10px;letter-spacing:5px;color:#9b9096;text-transform:uppercase}.lead,p{color:var(--muted);line-height:1.9}.lead{max-width:650px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;margin-top:28px;padding:15px 25px;border:1px solid #ff719b;border-radius:50px;color:white;text-decoration:none;background:#ff5b8d14;cursor:pointer;transition:.35s}.btn:hover{background:white;color:#10070c;transform:translateY(-3px);box-shadow:0 10px 40px #ff5b8d30}
+.hero{overflow:hidden}.hero:before{content:"";position:absolute;inset:-15%;background:radial-gradient(circle at 70% 35%,#ff5b8d33 0 12%,transparent 32%),radial-gradient(circle at 20% 80%,#ffd88d15,transparent 25%),linear-gradient(135deg,#080409,#1b0a13 50%,#050205);animation:zoom 14s infinite alternate}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#070309 5%,transparent 75%),linear-gradient(0deg,#070309,transparent 40%)}.hero .container{position:relative;z-index:3}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8vw;align-items:center}.photo{min-height:570px;border:1px solid #fff1;border-radius:28px;overflow:hidden;position:relative;background:#150b10;box-shadow:0 35px 100px #000}.photo img{width:100%;height:100%;min-height:570px;object-fit:cover}.placeholder{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#81777c}.placeholder b{font-size:60px;display:block;color:#ff6b98}
+.quote{font-family:"Cormorant Garamond";font-size:34px;line-height:1.15;color:#f6e9ee;margin:28px 0}
+.timeline{position:relative;margin-top:60px}.timeline:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:#fff2}.event{width:50%;padding:20px 65px 50px;position:relative}.event:nth-child(even){margin-left:50%}.event:after{content:"";position:absolute;top:31px;width:9px;height:9px;background:var(--pink);border-radius:50%;box-shadow:0 0 22px var(--pink)}.event:nth-child(odd):after{right:-4px}.event:nth-child(even):after{left:-4px}.event span{font-size:9px;letter-spacing:3px;color:var(--gold)}.event h3{font-size:38px;margin:8px 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:55px}.card{padding:32px;min-height:245px;border:1px solid #fff1;border-radius:22px;background:#fff0b;backdrop-filter:blur(12px);transition:.4s}.card:hover{transform:translateY(-9px);border-color:#ff5b8d66}.card b{font-size:9px;color:#777;letter-spacing:2px}.card h3{font-size:34px;margin:35px 0 8px}.card p{font-size:13px}
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;margin-top:50px}.pic{height:320px;grid-column:span 6;border:1px solid #fff1;border-radius:20px;overflow:hidden;position:relative;background:#150b10}.pic img{width:100%;height:100%;object-fit:cover}.pic label{position:absolute;bottom:13px;left:13px;background:#000a;border-radius:30px;padding:7px 12px;font-size:9px}
+.letter{text-align:center}.letter .container{max-width:850px}.letter p{font-size:16px;margin-top:22px}.signature{font-family:"Cormorant Garamond";font-size:42px;color:var(--rose);margin-top:28px}
+.surprise-stage{background:radial-gradient(circle,#ff5b8d18,transparent 35%)}.gift{font-size:70px;animation:bounce 1.5s infinite}.countdown{display:flex;justify-content:center;gap:10px;margin:30px 0}.unit{min-width:85px;padding:16px 10px;border:1px solid #fff2;border-radius:15px;background:#fff1}.unit strong{font-size:30px;display:block}.unit small{font-size:8px;letter-spacing:2px;color:#777}
+.surprise-box{margin:40px auto 0;max-width:620px;padding:34px 30px 30px;border:1px solid #ff5b8d40;border-radius:20px;background:#170a10cc;box-shadow:0 0 45px #ff5b8d1f}
+.surprise-box-title{position:relative;text-align:center;color:var(--pink);font-family:"Cormorant Garamond",serif;font-style:italic;font-size:15px;margin-bottom:20px}
+.surprise-box-title i{position:relative;padding:0 16px;background:transparent}
+.surprise-box-title:before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:linear-gradient(90deg,transparent,#ff5b8d55 20%,#ff5b8d55 80%,transparent)}
+.surprise-box-title i{display:inline-block;z-index:1;background:#170a10}
+.surprise-box-text{font-family:"Cormorant Garamond",serif;font-size:26px;color:#fff8fb;margin-bottom:6px}
+.surprise-box-text b{color:var(--pink);font-weight:600}
+.tamil-line{font-size:15px;color:#d8cdd2;margin-top:12px;line-height:1.7}
+.tamil-line.ask{color:var(--pink);margin-top:20px}
+.heart-question{width:70px;height:70px;margin:26px auto 0;position:relative;display:grid;place-items:center;color:var(--pink);font-size:64px;filter:drop-shadow(0 0 16px #ff5b8d99)}
+.heart-question span{position:absolute;font-family:Manrope,sans-serif;font-size:24px;color:var(--pink);font-weight:700;top:54%;transform:translateY(-50%)}
+.surprise-hint{margin-top:16px;text-align:center;font-size:11px;letter-spacing:.5px;color:var(--pink);opacity:.85}
+.video{display:block;text-align:center}.video-box{max-width:1000px;aspect-ratio:16/9;margin:40px auto 0;border-radius:25px;overflow:hidden;border:1px solid #fff2;background:#10080d}.video-box video{width:100%;height:100%;object-fit:cover}.note{font-size:10px;color:#756b70;margin-top:15px}
+#intro,#reveal{position:fixed;inset:0;z-index:50;display:grid;place-items:center;text-align:center;background:#040204}.intro-title{font-family:"Cormorant Garamond";font-size:clamp(65px,13vw,155px);line-height:.72;margin:25px}.intro-sub{font-size:9px;letter-spacing:5px;color:#8e8389}#intro{transition:1.2s}#intro.hide{opacity:0;visibility:hidden}
+#reveal{display:none;z-index:60;background:#030203}.reveal-inner{width:100%;height:100%;display:grid;place-items:center;position:relative;overflow:hidden}.reveal-inner:before{content:"";position:absolute;width:20vmin;height:20vmin;border-radius:50%;background:#ff5b8d55;filter:blur(60px);animation:glow 2s infinite alternate}.reveal-text{position:relative;z-index:2}.heart{font-size:70px;animation:heart .7s infinite}.number{font-family:"Cormorant Garamond";font-size:clamp(110px,28vw,300px);line-height:.7}.final-title{font-family:"Cormorant Garamond";font-size:clamp(55px,10vw,130px);line-height:.8}
+.music{position:fixed;z-index:30;right:20px;bottom:20px;width:55px;height:55px;border-radius:50%;border:1px solid #fff3;background:#180a11;color:white}.bars{height:100%;display:flex;justify-content:center;align-items:center;gap:3px}.bars i{width:2px;height:10px;background:var(--rose);animation:bar .7s infinite alternate}.bars i:nth-child(2){animation-delay:.2s}.bars i:nth-child(3){animation-delay:.4s}
+.reveal{opacity:0;transform:translateY(45px);transition:1s}.reveal.show{opacity:1;transform:none}
+footer{text-align:center;padding:35px;color:#5f555a;font-size:9px;letter-spacing:3px}
+@keyframes zoom{to{transform:scale(1.08)}}@keyframes bounce{50%{transform:translateY(-12px)}}@keyframes heart{50%{transform:scale(1.2)}}@keyframes glow{to{transform:scale(1.7);opacity:.4}}@keyframes bar{to{height:24px}}@keyframes rise{to{transform:translateY(-110vh);opacity:0}}
+.float{position:fixed;bottom:-30px;z-index:2;color:#ff6b9866;animation:rise linear forwards;pointer-events:none}
+@media(max-width:800px){section{padding:95px 6vw}.links{display:none}.grid{grid-template-columns:1fr;gap:40px}.photo,.photo img{min-height:420px}.cards{grid-template-columns:1fr}.timeline:before{left:6px}.event,.event:nth-child(even){width:100%;margin:0;padding:18px 0 40px 32px}.event:after,.event:nth-child(odd):after,.event:nth-child(even):after{left:2px;right:auto}.gallery{grid-template-columns:1fr 1fr}.pic,.pic:nth-child(n){grid-column:span 1;height:210px}.pic:first-child{grid-column:span 2}.countdown{gap:5px}.unit{min-width:68px;padding:12px 5px}.unit strong{font-size:24px}}
+
+/* Cinematic final love-letter reveal */
+#reveal{overflow:auto}
+#reveal .reveal-inner{min-height:100%;padding:55px 6vw}
+#reveal .reveal-text{width:100%;min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.love-letter-reveal{display:none;opacity:0;transform:translateY(35px);max-width:850px;width:100%;text-align:center;padding:20px 0 45px;animation:letterIn 1.8s ease forwards}
+.love-letter-reveal.show{display:block}
+.letter-kicker{font-size:9px;letter-spacing:5px;color:var(--pink);margin-bottom:20px}
+.letter-reveal-title{font-family:"Cormorant Garamond",serif;font-size:clamp(55px,9vw,105px);line-height:.85;margin-bottom:18px}
+.letter-line{width:70px;height:1px;background:linear-gradient(90deg,transparent,var(--rose),transparent);margin:0 auto 30px}
+.love-letter-reveal p{max-width:760px;margin:14px auto;color:#cbbdc4;font:400 18px/1.8 "Cormorant Garamond",serif}
+.love-letter-reveal p em{color:#ffb4c9;font-style:normal}
+.final-love-quote{font:500 clamp(27px,4vw,45px)/1.18 "Cormorant Garamond",serif;color:#fff0f5;margin:35px auto 25px;max-width:800px}
+.signature-reveal{font:500 35px "Cormorant Garamond",serif;color:var(--rose);margin-top:22px}
+@keyframes letterIn{to{opacity:1;transform:none}}
+@media(max-width:800px){
+  #reveal .reveal-inner{padding:35px 6vw}
+  .love-letter-reveal p{font-size:17px;line-height:1.7}
+  .final-love-quote{font-size:28px}
+}
+
+
+/* Final surprise — romantic handwritten letter */
+#reveal{overflow:auto;background:
+ radial-gradient(circle at 20% 20%,rgba(210,70,100,.08),transparent 28%),
+ radial-gradient(circle at 80% 70%,rgba(210,70,100,.08),transparent 30%),#050305}
+.love-letter-reveal{max-width:1000px;width:100%;padding:35px 0 60px;display:none;opacity:0;transform:translateY(30px);animation:letterIn 1.4s ease forwards}
+.love-letter-reveal.show{display:block}
+.parchment{position:relative;max-width:900px;margin:auto;padding:70px clamp(25px,7vw,90px) 75px;
+background:linear-gradient(125deg,#e9d1a1,#f5e1b8 35%,#dfc28c 100%);
+color:#24151a;box-shadow:0 25px 90px rgba(0,0,0,.65),0 0 55px rgba(213,74,105,.08);
+border:1px solid #a78355;overflow:hidden}
+.parchment:before{content:"";position:absolute;inset:12px;border:1px solid rgba(91,47,30,.25);pointer-events:none}
+.parchment:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 10% 10%,rgba(255,255,255,.35),transparent 22%),radial-gradient(circle at 90% 90%,rgba(89,48,20,.15),transparent 28%);pointer-events:none}
+.letter-deco{position:absolute;font-size:55px;filter:drop-shadow(0 8px 8px #0004);z-index:2}.rose-left{left:10px;top:25px}.rose-right{right:12px;top:30px;transform:rotate(35deg)}
+.wax{position:absolute;right:40px;bottom:25px;width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:#7e2024;color:#e8b1a2;font-size:27px;box-shadow:0 7px 10px #0004;z-index:3}
+.letter-kicker{position:relative;z-index:3;color:#8b3c3e;letter-spacing:4px;font-size:9px;text-transform:uppercase;margin-bottom:18px}
+.birthday-script{position:relative;z-index:3;font-family:"Cormorant Garamond",serif!important;font-size:clamp(48px,7vw,82px)!important;line-height:.85!important;color:#24151a!important;margin-bottom:8px!important}
+.birthday-script span{color:#8b202d}.yuvarani{position:relative;z-index:3;font:500 clamp(42px,6vw,70px)/.9 "Cormorant Garamond",serif;color:#8b202d;font-style:italic;margin-bottom:28px}
+.letter-photo-frame{position:relative;z-index:3;width:180px;margin:0 0 28px auto;padding:9px 9px 28px;background:#f0dfbc;box-shadow:0 7px 20px #0004;transform:rotate(4deg)}
+.letter-photo-frame img{display:block;width:100%;height:190px;object-fit:cover}.letter-photo-frame div{font:italic 17px "Cormorant Garamond",serif;margin-top:7px}
+.letter-photo-frame.img-fallback{height:auto}.letter-photo-frame.img-fallback:before{content:"♡";display:block;width:100%;height:190px;background:linear-gradient(135deg,#3a1420,#1c0812);color:#e08ba0;font-size:60px;display:grid;place-items:center}
+.letter-body{position:relative;z-index:3;text-align:left;max-width:780px;margin:auto}
+.letter-body p{color:#2b1b1e!important;max-width:none!important;font:500 19px/1.65 "Cormorant Garamond",serif!important;margin:13px 0!important}
+.letter-body .question{text-align:center;font-size:29px!important;font-style:italic;color:#8b202d!important}
+.letter-body em{color:#8b202d;font-style:italic}.heart-dot{color:#9d2c3b;margin-right:8px}.final-letter-line{text-align:center!important;margin:28px 0!important;font-size:24px!important;color:#6e222b!important}
+.final-letter-line strong{font-weight:600}.signature-block{text-align:right;margin-top:25px;font:italic 22px "Cormorant Garamond",serif;color:#4a292b}.signature-name{font-size:42px;margin-top:2px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:8px}
+.love-response{max-width:900px;margin:22px auto 0;padding:30px 20px 25px;border:1px solid rgba(235,103,137,.35);border-radius:18px;background:rgba(18,10,15,.78);box-shadow:0 20px 70px #0007}
+.love-response h3{font:500 clamp(32px,5vw,48px) "Cormorant Garamond",serif;color:#f5e5e9;margin-bottom:4px}.love-response p{margin:0 auto 22px;color:#ed7f9d;font:italic 25px "Cormorant Garamond",serif}
+.love-actions{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.love-actions button{min-height:120px;background:rgba(255,255,255,.025);border:1px solid #87475a;border-radius:10px;color:#ff88a6;cursor:pointer;font-size:34px;transition:.3s}.love-actions button span{display:block;font:500 14px "Cormorant Garamond",serif;color:#e9dfe3;margin-top:8px}.love-actions button:hover,.love-actions button.selected{background:rgba(198,45,85,.16);transform:translateY(-4px);box-shadow:0 0 25px #b8325c44}.love-result{margin-top:18px;color:#e9a2b5;font:italic 22px "Cormorant Garamond",serif}
+@media(max-width:700px){.parchment{padding:58px 22px 65px}.letter-deco{font-size:35px}.rose-left{left:4px}.rose-right{right:4px}.letter-photo-frame{width:140px}.letter-photo-frame img{height:150px}.letter-body p{font-size:18px!important}.love-actions{grid-template-columns:1fr 1fr}.love-actions button{min-height:105px}.wax{right:18px;width:55px;height:55px}}
+
+
+/* Reference-inspired final letter polish */
+.reveal-close{position:fixed;right:22px;top:18px;z-index:100;width:48px;height:48px;border-radius:50%;border:1px solid #ff5b8d66;background:#12070d;color:#ff9db9;font-size:30px;cursor:pointer}
+.reveal-close:hover{background:#ff5b8d18;transform:scale(1.06)}
+.parchment{border-radius:2px 5px 3px 4px;background:radial-gradient(circle at 8% 12%,rgba(255,255,255,.42),transparent 18%),radial-gradient(circle at 90% 86%,rgba(90,42,20,.16),transparent 24%),linear-gradient(125deg,#e8cf9e,#f4dfb6 38%,#dfc18a)}
+.letter-body p:first-child{text-align:center;font-style:italic}
+@media(max-width:700px){.reveal-close{right:12px;top:10px;width:42px;height:42px;font-size:26px}.parchment{padding:58px 19px 62px}.letter-body p{font-size:18px!important;line-height:1.62!important}.final-love-quote{font-size:27px;line-height:1.18}.signature-name{font-size:38px}}
+
+
+/* Full-screen final surprise photo */
+#reveal.final-open{display:block!important;}
+.final-photo-reveal{min-height:100vh!important;width:100%;padding:0!important;background:#000;}
+.final-photo-content{width:100%;height:100%;min-height:100vh;display:flex!important;align-items:center;justify-content:center;position:relative;overflow:hidden;}
+.final-surprise-photo-wrap{position:absolute;inset:0;display:none;align-items:center;justify-content:center;background:#000;z-index:3;animation:finalPhotoIn 1.5s ease forwards;}
+.final-surprise-photo{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center;background:#000;display:block;}
+.final-heart{position:relative;z-index:5;text-shadow:0 0 30px #ff5b8d;}
+.final-photo-reveal .reveal-close{z-index:20;}
+.final-photo-reveal .reveal-text{z-index:4;}
+@keyframes finalPhotoIn{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+.final-photo-reveal .float{position:absolute!important;z-index:10!important;color:#ff6b98cc!important;text-shadow:0 0 12px #ff5b8d99;pointer-events:none;}
+@media(max-width:700px){
+  #reveal{background:#000!important;}
+  .final-surprise-photo-wrap{inset:0;}
+  .final-surprise-photo{width:100vw;height:100vh;object-fit:contain;}
+}
+
+</style>
+</head>
+<body class="lock">
+<div id="particles"></div>
+
+<div id="intro">
+ <div>
+  <div class="intro-sub">A SURPRISE MADE FROM ALMOST TEN YEARS OF FEELINGS</div>
+  <div class="intro-title gradient">For You,<br>My Love.</div>
+  <button class="btn" id="enter">Begin Our Story ♥</button>
+ </div>
+</div>
+
+<nav><div class="logo">OUR STORY</div><div class="links"><a href="#beginning">Beginning</a><a href="#story">Story</a><a href="#memories">Memories</a><a href="#letter">Letter</a><a href="#video">Finale</a></div></nav>
+<button class="music" id="musicBtn"><span class="bars"><i></i><i></i><i></i><i></i></span></button>
+<audio id="music" loop><source src="birthday-song.mp3" type="audio/mpeg"></audio>
+
+<section class="hero" id="beginning">
+ <div class="container">
+  <div class="small reveal">The story I was too scared to tell</div>
+  <h1 class="reveal">Happy<br><span class="gradient">Birthday,</span><br>My Love.</h1>
+  <p class="lead reveal">I could have written a simple birthday wish. But after almost ten years of carrying this story in my heart, a simple “Happy Birthday” never felt enough.</p>
+  <a class="btn reveal" href="#story">Read our story →</a>
+ </div>
+</section>
+
+<section id="story">
+ <div class="container grid">
+  <div class="reveal">
+   <div class="kicker">01 / The first moment</div>
+   <h2>It started at a<br><span class="gradient">Club Event.</span></h2>
+   <div class="quote">“I came for my brother. I never knew I would leave with a person who would stay in my heart for years.”</div>
+   <p>I remember seeing you there. I don't know how to explain that first feeling, but something about you stayed in my mind. What began as a small crush slowly became something I could never completely forget.</p>
+  </div>
+  <div class="photo reveal"><div class="placeholder"><div><b></b><br><small></small></div></div><img src="main.jpg" onerror="this.remove()"></div>
+ </div>
+</section>
+
+<section>
+ <div class="container">
+  <div class="reveal"><div class="kicker">02 / Almost ten years</div><h2>Ten years of<br><span class="gradient">“one day.”</span></h2></div>
+  <div class="timeline">
+   <div class="event reveal"><span>7TH STANDARD</span><h3>The Crush</h3><p>That was when it started. I didn't know it would become such a huge part of my life.</p></div>
+   <div class="event reveal"><span>THROUGH FRIENDS</span><h3>I Asked About You</h3><p>Manoj became the first bridge. Through friends, and later through Shiva and Vijayanathan, I slowly came to know about you.</p></div>
+   <div class="event reveal"><span>FROM A DISTANCE</span><h3>Bus Stops & Badminton</h3><p>I saw you at the bus stop. I saw you while playing badminton. So many times I wanted to speak. So many times fear made me walk away.</p></div>
+   <div class="event reveal"><span>YOUR BIRTHDAYS</span><h3>The Silly Little Things</h3><p>Sometimes I would even wear the same colour as you. You may not have noticed. But I noticed everything.</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="container grid">
+  <div class="photo reveal"><div class="placeholder"><div><b></b><br><small></small></div></div><img src="photo1.jpg" onerror="this.remove()"></div>
+  <div class="reveal">
+   <div class="kicker">03 / I never gave up</div>
+   <h2>Even when the<br><span class="gradient">number was gone.</span></h2>
+   <p>During my college days, my phone was lost. Old contacts disappeared. Emails and numbers were gone. But I still wanted to find yours.</p>
+   <div class="quote">“When someone matters to you, even a lost number can feel like a whole missing chapter.”</div>
+   <p>I checked old emails. I searched everywhere. I asked people again and again. I begged friends for help. I kept looking, even when I thought it might be impossible.</p>
+  </div>
+ </div>
+</section>
+
+<section class="center">
+ <div class="container reveal">
+  <div class="kicker">04 / Finally</div>
+  <h2>I found your number.<br><span class="gradient">And found my courage.</span></h2>
+  <p style="max-width:700px;margin:28px auto">After all those years, I finally got your number. It took more courage than I can explain. And then, for the first time, I said the words I had been carrying since 7th standard.</p>
+  <div class="quote">“It wasn't just a proposal. It was almost ten years of silence finally becoming words.”</div>
+ </div>
+</section>
+
+<section id="memories">
+ <div class="container">
+  <div class="reveal"><div class="kicker">05 / What I want for you</div><h2>I don't want to<br><span class="gradient">change you.</span></h2></div>
+  <div class="cards">
+   <article class="card reveal"><b>YOUR FREEDOM</b><h3>Be yourself.</h3><p>Enjoy your life. Laugh. Make memories. Talk to your friends. I don't want to control the person you are.</p></article>
+   <article class="card reveal"><b>YOUR HAPPINESS</b><h3>That matters first.</h3><p>More than anything, I want to see you happy. Your happiness is something I genuinely care about.</p></article>
+   <article class="card reveal"><b>MY TRUST</b><h3>I trust you.</h3><p>You can have supportive friends, including boys. I won't turn love into restrictions. I want trust to be stronger than fear.</p></article>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="container">
+  <div class="reveal"><div class="kicker">06 / The memories</div><h2>Moments I would<br><span class="gradient">Recreate With You.</span></h2></div>
+  <div class="gallery">
+   <div class="pic reveal"><img src="photo.png" alt="Memory 1"><label>The beginning ♥</label></div>
+   <div class="pic reveal"><img src="photo4.png" alt="Memory 2"><label>That smile</label></div>
+   <div class="pic reveal"><img src="photo2.png" alt="Memory 3"><label>A little memory</label></div>
+   <div class="pic reveal"><img src="photo3.jpg" alt="Memory 4"><label>Forever favourite</label></div>
+   
+ </div>
+</section>
+
+<section class="letter" id="letter">
+ <div class="container reveal">
+  <div class="kicker">07 / The words I couldn't say</div>
+  <h2>Almost ten years<br>in <span class="gradient">one letter.</span></h2>
+  <p>Happy Birthday, my love. ❤️</p>
+  <p>I don't know if I will ever be able to express everything perfectly. But I want you to know that every second I spend talking to you feels peaceful to me. You became someone I had waited so long to speak to.</p>
+  <p>I know I was late. I know I stayed silent when I should have spoken. There were so many moments when I wanted to come and talk to you, but fear stopped me. Even now, I sometimes don't know how to put everything in words.</p>
+  <p>If I ever made you uncomfortable by calling you by your name or approaching you in a way that wasn't right, I'm truly sorry. I never wanted to cross a line. I only knew that I liked you, and I didn't always know how to express it.</p>
+  <p>I have never wanted to rule your life. I want you to enjoy it. Keep your friends. Make new memories. Talk to the people who support you. Be the same person you have always been. I trust you, and I want that trust to remain stronger than any insecurity.</p>
+  <p>My sister knows about you. My mother knows. My brother knows. You were never a tiny secret in my life. You became such a big part of my thoughts that the people closest to me knew about you too.</p>
+  <p>Even during festivals, I would come hoping to see you at least once. Sometimes seeing you for a few seconds was enough to make the entire trip feel worth it.</p>
+  <p>There was another chapter in my life too. It ended, and I don't regret that it ended. I am grateful for the lessons it gave me, but today I am happy that I can finally speak honestly about the person I had carried in my heart for so long.</p>
+  <p>And if I ever get the chance to plan my future, I don't want it to be made only of big promises. I want ordinary things — conversations, laughter, random calls, birthdays, small fights that end in smiles, and countless normal days that become special simply because you're there.</p>
+  <div class="quote">“I don't want just one beautiful moment with you. I want a life full of little moments that we can remember together.”</div>
+  <div class="signature">Forever & Always, Yours ♥</div>
+ </div>
+</section>
+
+<section class="surprise-stage center">
+ <div class="container reveal">
+  <div class="kicker">08 / Don't stop here</div><div class="gift">🎁</div>
+  <h2>There is one more<br><span class="gradient">surprise.</span></h2>
+  <p style="margin-top:20px">Everything you just read was only the story. The real surprise comes next.</p>
+  <div class="countdown"><div class="unit"><strong id="d">00</strong><small>DAYS</small></div><div class="unit"><strong id="h">00</strong><small>HOURS</small></div><div class="unit"><strong id="m">00</strong><small>MINUTES</small></div><div class="unit"><strong id="s">00</strong><small>SECONDS</small></div></div>
+  <button class="btn" id="surpriseBtn">Open the final surprise ♥</button>
+
+  <div class="surprise-box">
+   <div class="surprise-box-title"><i>Surprise for you ♡</i></div>
+   <p class="surprise-box-text">There is a <b>real surprise</b> for you.</p>
+   <p class="tamil-line">நீ அடிக்கடி என்கிட்ட கேப்பல...</p>
+   <p class="tamil-line">"என்ன உனக்கு பிடிச்சிருக்கு?"</p>
+   <p class="tamil-line">நீ ஏன் என்ன லவ் பண்ணணும் தோணும்னு.</p>
+   <p class="tamil-line ask">அதுக்கான பதில் தெரிஞ்சிக்க ரெடியா?</p>
+   <div class="heart-question">♡<span>?</span></div>
+  </div>
+  <div class="surprise-hint">Hint : This will be the most special part ♥</div>
+ </div>
+</section>
+
+<section id="video" class="video center">
+ <div class="container">
+  <div class="kicker">09 / The final chapter</div>
+  <h2>This one is<br><span class="gradient">just for you.</span></h2>
+  <p style="max-width:700px;margin:20px auto">Turn the lights down. Put on the headphones. Press play. Let the memories, music and everything I couldn't say become one final birthday moment.</p>
+  <div class="video-box"><video id="videoPlayer" controls playsinline poster="poster.jpg"><source src="birthday-video.mp4" type="video/mp4">Your browser does not support video.</video></div>
+  <div class="note">Replace <b>assets/birthday-video.mp4</b> with your complete birthday video.</div>
+ </div>
+</section>
+
+<section class="center">
+ <div class="container reveal">
+  <div class="kicker">10 / Always</div>
+  <h2 class="gradient">Happy Birthday,<br>My Love. ❤️</h2>
+  <div class="quote">“You are not just my today. You are the person I hope to find in all my tomorrows.”</div>
+  <p>Thank you for becoming one of the most beautiful stories of my life.</p>
+ </div>
+</section>
+<footer>MADE WITH ALL MY LOVE ♥</footer>
+
+<div id="reveal" aria-hidden="true">
+  <div class="reveal-inner final-photo-reveal">
+    <button id="closeReveal" class="reveal-close" aria-label="Close final surprise">×</button>
+    <div class="reveal-text final-photo-content">
+      <div class="heart final-heart">♥</div>
+      <div class="number" id="number">3</div>
+      <div class="final-title gradient" id="finalTitle">Get ready...</div>
+      <div class="final-surprise-photo-wrap" id="finalSurprisePhoto">
+        <img src="final-surprise.jpg" alt="Final surprise" class="final-surprise-photo">
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+const intro=document.getElementById('intro'),enter=document.getElementById('enter'),music=document.getElementById('music'),musicBtn=document.getElementById('musicBtn');
+enter.onclick=()=>{intro.classList.add('hide');document.body.classList.remove('lock');music.play().catch(()=>{})};
+musicBtn.onclick=()=>music.paused?music.play():music.pause();
+
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(e=>obs.observe(e));
+
+function floatHeart(){let x=document.createElement('span');x.className='float';x.textContent=['♥','♡','✦'][Math.floor(Math.random()*3)];x.style.left=Math.random()*100+'vw';x.style.fontSize=10+Math.random()*24+'px';x.style.animationDuration=6+Math.random()*7+'s';document.getElementById('particles').appendChild(x);setTimeout(()=>x.remove(),14000)}
+setInterval(floatHeart,700);
+
+let target=new Date();target.setHours(24,0,0,0);
+function clock(){let z=Math.max(0,target-new Date()),q=Math.floor(z/1000);d.textContent=String(Math.floor(q/86400)).padStart(2,'0');q%=86400;h.textContent=String(Math.floor(q/3600)).padStart(2,'0');q%=3600;m.textContent=String(Math.floor(q/60)).padStart(2,'0');s.textContent=String(q%60).padStart(2,'0')}
+clock();setInterval(clock,1000);
+
+const reveal=document.getElementById('reveal'),num=document.getElementById('number'),finalTitle=document.getElementById('finalTitle'),finalPhoto=document.getElementById('finalSurprisePhoto');
+function finalHearts(){
+  const layer=document.querySelector('.final-photo-content');
+  for(let i=0;i<70;i++){
+    const x=document.createElement('span');
+    x.className='float';
+    x.textContent=['♥','♡','✦'][Math.floor(Math.random()*3)];
+    x.style.left=Math.random()*100+'vw';
+    x.style.bottom=(-10-Math.random()*20)+'vh';
+    x.style.fontSize=(12+Math.random()*28)+'px';
+    x.style.animationDuration=(4+Math.random()*5)+'s';
+    x.style.animationDelay=(Math.random()*1.8)+'s';
+    layer.appendChild(x);
+    setTimeout(()=>x.remove(),9000);
+  }
+}
+document.getElementById('surpriseBtn').onclick=()=>{
+  reveal.classList.add('final-open');
+  reveal.style.display='block';
+  reveal.setAttribute('aria-hidden','false');
+  document.body.classList.add('lock');
+  finalPhoto.style.display='none';
+  let n=3;
+  num.style.display='block';
+  num.textContent=n;
+  finalTitle.textContent='Get ready...';
+  let t=setInterval(()=>{
+    n--;
+    if(n>0){
+      num.textContent=n;
+      num.animate([{transform:'scale(.65)',opacity:.25},{transform:'scale(1)',opacity:1}],{duration:650,easing:'ease-out'});
+    }else{
+      clearInterval(t);
+      num.style.display='none';
+      finalTitle.textContent='';
+      finalPhoto.style.display='flex';
+      finalHearts();
+    }
+  },1000);
+};
+
+const closeReveal=document.getElementById('closeReveal');
+if(closeReveal){closeReveal.onclick=()=>{
+  reveal.style.display='none';
+  reveal.classList.remove('final-open');
+  reveal.setAttribute('aria-hidden','true');
+  document.body.classList.remove('lock');
+  finalPhoto.style.display='none';
+}};
+
+</script>
+</body>
+</html>
